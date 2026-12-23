@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Televista Cloud
+    url: https://cloud.grupotelevista.com
+    about: Consola y documentación de la nube de Grupo Televista
+  - name: Sitio web
+    url: https://grupotelevista.com
+    about: Sitio institucional
