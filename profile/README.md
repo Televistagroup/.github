@@ -26,7 +26,6 @@
 | [`smartol_docker`](https://github.com/Televistagroup/smartol_docker) | PostgreSQL dockerizado para el histórico de ONUs (SmartOLT) |
 | [`falak-config`](https://github.com/Televistagroup/falak-config) | Configuración de despliegue de Falak (orbit) |
 | [`images`](https://github.com/Televistagroup/images) | Recursos gráficos institucionales |
-| [`televista-cloud-landing`](https://github.com/televista-git/televista-cloud-landing) | Landing de Televista Cloud |
 
 ## Contacto
 
